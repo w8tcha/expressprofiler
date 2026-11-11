@@ -2,7 +2,7 @@
   <PropertyGroup>
     <ProductVersion>9.0.30729</ProductVersion>
     <OutputType>WinExe</OutputType>
-    <TargetFramework>net10.0-windows</TargetFramework>
+    <TargetFramework>net11.0-windows</TargetFramework>
     <StartupObject>ExpressProfiler.Program</StartupObject>
     <FileUpgradeFlags />
     <UpgradeBackupLocation />
